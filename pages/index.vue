@@ -14,7 +14,7 @@
         <span class="h2-like">Адреси кафе</span>
         <table class="locations">
             <tbody>
-                <tr>
+                <!--                <tr>
                     <td>вул. Приморський бульвар, 10</td>
                     <td>
                         <div class="location">
@@ -30,7 +30,7 @@
                             />
                         </div>
                     </td>
-                </tr>
+                </tr>-->
                 <tr>
                     <td>вул. Осіпова, 10</td>
                     <td>
