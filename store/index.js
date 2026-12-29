@@ -406,12 +406,13 @@ export const actions = {
     submitForm({ commit, state }) {
         const orderFormFields = Object.keys(state.orderForm);
         const emptyFields = orderFormFields.filter(
-            field => !state.orderForm[field]
+            // комментарий - единственное необязательное поле
+            field => field !== 'comment' && !state.orderForm[field]
         );
         if (this.state.orderForm.phone.length < 19) {
             emptyFields.push('phone');
         }
-        if (emptyFields.length > 1) {
+        if (emptyFields.length) {
             commit(SET_ORDER_FORM_FIELD_ERROR, emptyFields);
         } else {
             // eslint-disable-next-line no-undef
